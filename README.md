@@ -94,7 +94,7 @@ An AI-powered chatbot built to answer questions about this project using **Retri
 
 ### 🔗 Try it live
 
-**[Chat with the VideoTube RAG Bot →](https://your-streamlit-url-here.streamlit.app)**
+**[Chat with the VideoTube RAG Bot →](https://rag-chatbot-stp9ncsc7hk6vqh3itpvfm.streamlit.app/)**
 
 ### How it works
 
