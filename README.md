@@ -86,23 +86,30 @@ VideoTube/
 ├── package.json
 └── README.md
 ```
+---
+
 ## 🤖 RAG Chatbot
 
-An AI-powered chatbot built to answer questions about this project using **Retrieval-Augmented Generation (RAG)**.
+An AI-powered chatbot built to answer questions about this project using **Retrieval-Augmented Generation (RAG)** — now with a live web interface.
+
+### 🔗 Try it live
+
+**[Chat with the VideoTube RAG Bot →](https://your-streamlit-url-here.streamlit.app)**
 
 ### How it works
-- Reads the project documentation (README.md)
+
+- Reads the project documentation (`README.md`)
 - Converts it into embeddings using `all-MiniLM-L6-v2`
 - Stores them in a **ChromaDB** vector store
 - Uses **Groq's LLaMA 3.1** model to generate answers based on retrieved context
 
 ### Tech Stack
+
 - 🦜 LangChain
 - 🧠 HuggingFace Embeddings
 - ⚡ Groq (LLaMA 3.1 8b Instant)
 - 🗄️ ChromaDB
+- 🎈 Streamlit (web interface)
 
-### Setup
-1. Clone the repo
-2. Install dependencies:
+
 
